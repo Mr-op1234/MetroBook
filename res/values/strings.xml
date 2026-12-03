@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">MetroBook can top up your metro card up to your UPI app, check a card balance, and show train times. When you press Start, it signs in to Aamar Kolkata Metro if needed, selects your route and passenger count, taps Pay to Book and your chosen UPI app, then stops. You complete the payment yourself.</string>
+</resources>
