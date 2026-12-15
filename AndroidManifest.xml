@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="local.metrobook"
-    android:versionCode="13"
-    android:versionName="1.2">
+    android:versionCode="14"
+    android:versionName="1.3">
 
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
 
     <!-- Optional. Granted only from a computer, with enable_auto_accessibility.py, so that
          MetroBook can switch its own accessibility service on and off. -->
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <queries>
         <package android:name="org.cris.kmmts" />

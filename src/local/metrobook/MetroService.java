@@ -254,6 +254,7 @@ public class MetroService extends AccessibilityService {
 
     private void finish(String message) {
         end();
+        Alert.notifyDone(this);
         store.setLastResult(message);
         Toast.makeText(this, message, Toast.LENGTH_LONG).show();
         // Left on only while MetroBook itself is open.

@@ -49,6 +49,10 @@ repeats the steps for you.
 - **Any UPI app.** If your app has no tile on the payment page, MetroBook opens Android's list
   of UPI apps and picks it once, never "Always".
 - **Automatic accessibility switching** (optional). The service can switch itself on and off.
+- **Finished alert.** When a run ends, the phone vibrates and sounds your alarm tone for 2
+  seconds, so you can start a run, pocket the phone and walk. MetroBook briefly sets the alarm
+  volume to maximum for this, then restores it. Vibration uses the accessibility category, so
+  raise that vibration setting if your phone has it low or off.
 - **Passengers.** Choose 1 to 4 passengers for each route.
 - **Sign in.** Every feature fills in your password when the metro app asks for it, including
   from a pop-up.
@@ -362,6 +366,7 @@ MetroBook/
 |   |-- MainActivity.java       Dashboard, side menu and dialogs
 |   |-- MetroService.java       Reads the screen and performs actions
 |   |-- Store.java              Saved data and encryption
+|   |-- Alert.java              Vibration and sound when a run ends
 |   |-- AutoToggle.java         Switches the accessibility service on and off
 |   `-- core/                   Plain Java, with no Android imports
 |       |-- FlowEngine.java     Decides the next action
